@@ -5,7 +5,9 @@
   "main": "app.js",
   "scripts": {
     "start": "node app.js",
-    "dev": "NODE_ENV=development node app.js"
+    "dev": "NODE_ENV=development node app.js",
+    "start:weather": "node weather-app.js",
+    "dev:weather": "NODE_ENV=development node weather-app.js"
   },
   "keywords": [
     "slack",
